@@ -2,15 +2,16 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./assets/Icon-BnsT0MV8.svg" />
+    <link rel="icon" type="image/svg+xml" href="./assets/Icon-BoVZGb5K.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-gg</title>
-    <script type="module" crossorigin src="./assets/main-CApyAORk.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/main-Cfjy9e-V.css">
+    <title>Jeu</title>
+    <script type="module" crossorigin src="./assets/main-kkWr0m8k.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-MitpLGQq.css">
   </head>
   <body>
 
-<div class="navbar bg-base-100 shadow-sm">
+
+<header class="navbar bg-base-100 shadow-sm">
   <div class="navbar-start">
     <div class="dropdown">
       <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -19,48 +20,137 @@
       <ul
         tabindex="-1"
         class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
-        <li>
-          <a>Parent</a>
-          <ul class="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
+<li><a href="./index.html">Accueil</a></li>
+            <li><a class="menu-active" href="./jeu.html">Le jeu</a></li>
+            <li><a  href="./contact.html">Contact</a></li>
           </ul>
-        </li>
-        <li><a>Item 3</a></li>
       </ul>
     </div>
-    <img class="w-60" src="./assets/pendulum_logo-12x%201-DwGMHIAv.svg"></img>
+    <img class="w-60" src="./assets/pendulum_logo-CBgQ9PYb.svg"></img>
   </div>
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
-      <li><a>Item 1</a></li>
-      <li>
-        <details>
-          <summary>Parent</summary>
-          <ul class="p-2 bg-base-100 w-40 z-1">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
+<li><a href="./index.html">Accueil</a></li>
+            <li><a class="menu-active" href="./jeu.html">Le jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
           </ul>
-        </details>
-      </li>
-      <li><a>Item 3</a></li>
-    </ul>
   </div>
-  <div class="navbar-end">
-<input type="checkbox" value="synthwave" class="toggle theme-controller" />
-<button class="btn m-2">SON</button>
+  <div class="navbar-end gap-5">
+ <input id="theme" type="checkbox" value="luxury" class="toggle theme-controller" />
+
+         <audio id="sonCloche" src="./assets/cloche_shoot-DBHYccWc.ogg"></audio>
+
+        <button class="btn" id="btn-lecture">
+        <span id="play" class="icon-play"></span>
+        </button>
+
+        <audio loop id="musique" src="./assets/pendulum_shop-Bu8FEdDq.ogg"></audio>
+
   </div>
+</header>
 </div>
 
 <main>
+  <section class="flex flex-col items-center gap-4 px-4 py-16">
+    <h1 class="text-5xl font-bold">Le jeu</h1>
+    <h2 class="text-3xl font-bold">Histoire</h2>
+    <div class="flex flex-col gap-4 max-w-2xl text-lg">
+      <p>La tour horloge est une sorte de petit royaume autosuffisant, habité par un peuple de petites cloches anthropomorphiques.</p>
+      <p>Peu avant le début du jeu, une armée de parasites menée par leur reine a anéanti l'armée de la tour et pris le contrôle des trois premiers étages.</p>
+      <p>Cloche, une jeune recrue qui a survécu à l'invasion, est le dernier espoir de son peuple. Le Roi Carillon l'envoie vaincre la Reine des Parasites pour mettre fin à l'invasion.</p>
+    </div>
+  </section>
+
+  <section class="flex flex-col items-center gap-8 bg-base-200 px-4 py-16">
 
 
+    <h2 class="text-4xl font-bold">La descente de Cloche</h2>
+    <p class="max-w-2xl text-center">Vous devez vous combattre de salle en salle, vaincre le mini-boss de chaque étage, et descendre jusqu'au rez-de-chaussée, là où se trouve la Reine des Parasites, afin de la vaincre.</p>
+
+    <div id="cartes" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+      <div id="etage3" class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">1. Troisième étage</h3>
+          <p > Deux ennemis de base peuvent être affrontés ici.</p>
+        </div>
+        <figure><img src="./assets/etage3-BYyLCrMF.webp" alt="Troisième étage de la tour" loading="lazy" /></figure>
+      </div>
+
+
+      <div id="etage2"  class="card bg-base-100 shadow-sm">
+        <div  class="card-body">
+          <h3 class="card-title">2. Deuxième étage</h3>
+                  <p >Deux nouveaux types d'ennemis s'ajoutent aux ennemis de base.</p> 
+        </div>
+
+        <figure><img src="./assets/etage2-BmArOfy2.webp" alt="Deuxième étage de la tour" loading="lazy" /></figure>
+      </div>
+     
+      <div id="etage1"  class="card bg-base-100 shadow-sm">
+        <div  class="card-body">
+          <h3 class="card-title">3. Premier étage</h3>
+          <p >Tous les ennemis sont mutants sur cet étage, ce sont des versions plus fortes des ennemis retrouvés sur d'autres étages.</p>
+        </div>
+        <figure><img  src="./assets/etage1-C4wfPDqy.webp" alt="Premier étage de la tour" loading="lazy" /></figure>
+      </div>
+  
+
+      <div id="finalboss" class="card bg-base-100 shadow-sm">
+        <div   class=" flex-none card-body">
+          <h3 class="card-title">4. Boss Final: La Reine des Parasites</h3>
+        </div>
+        <figure class="my-auto"><img class="w-120" src="./assets/final_boss-ByrAsICC.webp" alt="La Reine des Parasites" loading="lazy" /></figure>
+      </div>
+    </div>
+  </section>
+
+<section class="flex flex-col items-center gap-8 bg-base-200 px-4 py-16">
+    <h2 class="text-4xl font-bold">Le Magasin</h2>
+    <p class="max-w-2xl text-center">Vous pouvez accumuler des pièces de plombs lorsque vous vainquez tous les ennemis d'une salle. Avec ces pièces vous pouvez acheter des améliorations et ajouter des objets possibles à vos essais.</p>
+
+    <div id="cartes_magasin" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-6">
+      <div id="magasin1" class="card bg-base-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">Améliorations</h3>
+          
+<div id="galerie" class=" gap-4">
+  
+  <a href="./src/assets/images/magasin1_zoom.webp" data-pswp-width="1920" data-pswp-height="1080">
+    <img src="./assets/magasin1_thumbnail-D9Qcun5W.webp" alt="La première page du magasin, les améliorations." loading="lazy" class="rounded-box">
+  </a>
+</div>
+
+        </div>
+
+      </div>
+
+      <div id="magasin2"  class="card bg-base-100 shadow-sm">
+        <div  class="card-body">
+          <h3 class="card-title">Objets</h3>
+<div id="galerie" class=" gap-4">
+  
+  <a href="./src/assets/images/magasin2_zoom.webp" data-pswp-width="1920" data-pswp-height="1080">
+    <img src="./assets/magasin2_thumbnail-DEsgdGZ5.webp" alt="La première page du magasin, les améliorations." loading="lazy" class="rounded-box">
+  </a>
+</div>
+        </div>
+     
+      </div>
+
+    </div>
+  </section>
+
+  <section class="flex flex-col items-center gap-6 px-4 py-16 text-center">
+    <h2 class="text-4xl font-bold">Les contrôles</h2>
+    <p><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd> ou <kbd class="kbd"> <span class="icon-move-up"></span>  </kbd> <kbd class="kbd"> <span class="icon-move-left"></span>  </kbd>  <kbd class="kbd"> <span class="icon-move-down"></span>  </kbd> <kbd class="kbd"> <span class="icon-move-up"></span>  </kbd>: déplacer Cloche</p>
+    <p><kbd class="kbd">Espace</kbd> : utiliser l'objet tenu</p>
+    <p><kbd class="kbd">Clic</kbd> (peut être maintenu) : tirer</p>
+  </section>
 </main>
 
 
 <footer class="flex flex-col sm:flex-row items-center gap-4 bg-base-200 p-10">
-  <img class="w-30" src="data:image/svg+xml,%3csvg%20width='512'%20height='512'%20viewBox='0%200%20512%20512'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3cpath%20d='M131%200H381V512H131V0Z'%20fill='url(%23pattern0_3_2)'/%3e%3cdefs%3e%3cpattern%20id='pattern0_3_2'%20patternContentUnits='objectBoundingBox'%20width='1'%20height='1'%3e%3cuse%20xlink:href='%23image0_3_2'%20transform='matrix(0.00455111%200%200%200.00222222%20-0.000622222%200)'/%3e%3c/pattern%3e%3cimage%20id='image0_3_2'%20width='220'%20height='450'%20preserveAspectRatio='none'%20xlink:href='data:image/png;base64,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'/%3e%3c/defs%3e%3c/svg%3e" alt="">
+  <img id="cloche" class="w-30 cursor-pointer" src="data:image/svg+xml,%3csvg%20width='512'%20height='512'%20viewBox='0%200%20512%20512'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3cpath%20d='M131%200H381V512H131V0Z'%20fill='url(%23pattern0_3_2)'/%3e%3cdefs%3e%3cpattern%20id='pattern0_3_2'%20patternContentUnits='objectBoundingBox'%20width='1'%20height='1'%3e%3cuse%20xlink:href='%23image0_3_2'%20transform='matrix(0.00455111%200%200%200.00222222%20-0.000622222%200)'/%3e%3c/pattern%3e%3cimage%20id='image0_3_2'%20width='220'%20height='450'%20preserveAspectRatio='none'%20xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAAHCCAYAAACE8afeAAAAAXNSR0IArs4c6QAACa9JREFUeJzt3bGrneUdwPFzS2hFJ7XQgtKOgpt0i1ulk4NioNcsGUo6Z+zf0DFzLx1cNAVBBydxNFtxEzK2RGih1imSuqRDoYsp/V3uk+/75tzPZ354zzn3ni/PcH48z+EAAAAAAAAAAAAAAAAAAAAAALDOydZvgO95tPh5/sc78oOt3wBcJoKDkOAgJDgICQ5CgoOQ4CAkOAgJDkKmEDqjCZKvP/tw9LAXfvnOaN3Jyfhf7LsQsMNBSHAQEhyEBAchwUFIcBASHIQEByHBQch0wcWNJkge3H9r9LDnXv74Qm8meF3fmQuww0FIcBASHIQEByHBQUhwEBIchAQHIcFB6MrWb+CyuPX5u8OVaydNtnpdHs8OByHBQUhwEBIchAQHIcFBSHAQEhyEBAch51Nc3OhMk6mbd95f+bjD2en1pc87+M5ciB0OQoKDkOAgJDgICQ5CgoOQ4CAkOAgJDkKXcWpgk8mQ3//4h6N1L75x7SJv53u+/uzD0brf/eO70TqTKxdjh4OQ4CAkOAgJDkKCg5DgICQ4CAkOQoKD0DH9yj+aIFl9Zsjt1z9Y+ryH924sfd4zr7y39Hnz23hmzjG5chTfVTschAQHIcFBSHAQEhyEBAchwUFIcBASHISehl/vj2KCZOrZlz5a+rxvv3p76fOmTKQ8nh0OQoKDkOAgJDgICQ5CgoOQ4CAkOAgJDkJb/ip/FBMkq88g2TtnpFyMHQ5CgoOQ4CAkOAgJDkKCg5DgICQ4CAkOQle2fgN7tdUEyepJjtWfY/q81Z/jWNjhICQ4CAkOQoKDkOAgJDgICQ5CgoOQ4CB0NJMmq88qmU5KTG+72eoWm71/jun/bfXZJ1uxw0FIcBASHIQEByHBQUhwEBIchAQHIcFB6GgmTbay1QTJasfyOfbODgchwUFIcBASHIQEByHBQUhwEBIchAQHIcFBSHAQEhyEBAchwUFIcBASHIQEByHBQUhwEDqaM02mt6usvmVn77fnTG31OY7lVpwpOxyEBAchwUFIcBASHIQEByHBQUhwEBIchE62fgMDjyaLbt55f+mLTidSHt67sfR1n3nlvaXP2+r9rZ4gOTu9Pl266++0HQ5CgoOQ4CAkOAgJDkKCg5DgICQ4CAkOQk/DmSajyYGz0+ubTKSstnoyZO+OZYJkyg4HIcFBSHAQEhyEBAchwUFIcBASHIQEB6GnYdJk16ZnfOx9gmT1WSo8nh0OQoKDkOAgJDgICQ5CgoOQ4CAkOAgJDkKXbtLky7uzdbcOs9tfprfsTCc5nn3po9G6qW+/envp86a34kz/zpeNHQ5CgoOQ4CAkOAgJDkKCg5DgICQ4CAkOQk/DjSSjW3Gu3lp7K86rV5c+bjyRspXpBMnU6kmTu7eP45YdOxyEBAchwUFIcBASHIQEByHBQUhwEBIchC7dmSaXbYJkavo5phMp07/zZTv7xA4HIcFBSHAQEhyEBAchwUFIcBASHIQEB6Encf7D6AySqelZJasnSFbb+0TK6jNNVptOpJzj7JOppY3Y4SAkOAgJDkKCg5DgICQ4CAkOQoKDkOAgdJ5f0Te5xWa1yzaRciwTJFtZfWuPHQ5CgoOQ4CAkOAgJDkKCg5DgICQ4CAkOQieHI5kgWW3vEyl7t/cJktWmEyl2OAgJDkKCg5DgICQ4CAkOQoKDkOAgJDgIXdn6Dfw/T+A2lOHrbvKyXNDeJ6LscBASHIQEByHBQUhwEBIchAQHIcFBSHAQ2mzSZDpBcvPObHLg7HTtRMrzP/nZaN0///aX0bqTk9lFRQ/uvzVa9/DejdG6F9+4Nlr36NHoaJvDCz/9+WjdN3//62jd1OrvwVYTKXY4CAkOQoKDkOAgJDgICQ5CgoOQ4CAkOAjNxh/+YzaKMDSd5JhOLEwnEf7w63dH66amEySrP+/U6tedTqRM/fZPH4zWTSdItvo7H4Yt2eEgJDgICQ5CgoOQ4CAkOAgJDkKCg5DgIHSeSZOp0SjCdCJg6glMDoysnmzY6kyTDSc0Rjb8vixtxA4HIcFBSHAQEhyEBAchwUFIcBASHIQEB6Hz3J4zmiCZ3koyvT1nOmGwehJhK7c+n5658t0TfR//y97/ztMJknN8T6eHuDjTBPZGcBASHIQEByHBQUhwEBIchAQHIcFBaPntOdNf8KemEylTxzIpMXXZPu+G3z+TJrA3goOQ4CAkOAgJDkKCg5DgICQ4CAkOQuc502QTe59c2butbruZWv3/3Ts7HIQEByHBQUhwEBIchAQHIcFBSHAQEhyEdj9pMvWvb/44WjedbJg+77U3fzNaN3V2unYS5uadtZMcX3wy+7v86PnZ32X6d54+b+/scBASHIQEByHBQUhwEBIchAQHIcFBSHAQOs/tOVOb3LIznVjYynQiZTpp8uD+W6N1z7388WjdL278arRuK6snTVbfijNlh4OQ4CAkOAgJDkKCg5DgICQ4CAkOQoKD0GaTJlOXbSLlz+99Olo3Pavk9usfjNZNJ1KmppMrG06QTJk0gaeV4CAkOAgJDkKCg5DgICQ4CAkOQoKD0Hluz9nkrJLp5MD0dVff6rJ3tz5/d7Tuwf3Z8x7euzFa9+Ib10brrt6a/T9Wfw+m7t6+Pp2cGk2k2OEgJDgICQ5CgoOQ4CAkOAgJDkKCg5DgIHSe8xo2mTSZmk4i7P2WmOmZJlPTs0+mpmekrJ9I2ff36mDSBPZHcBASHIQEByHBQUhwEBIchAQHIcFB6DxnmmxierbIdBJh9Vklr7259vaX1ZMmX96drXv16mzd9IyUs9O1EyTT/9vq23hWs8NBSHAQEhyEBAchwUFIcBASHIQEByHBQejKYaOzSlZPfGx1280Xn8xed/VEyvSskrPT6Zkc25wZstX3YDqRMv3eT2/ZscNBSHAQEhyEBAchwUFIcBASHIQEByHBQWj3Z5oci+lEymrT24LOcUvM0te9bOxwEBIchAQHIcFBSHAQEhyEBAchwUFIcBDabNJkeqbEVmeV7N3qyZVjmQxxew7wX4KDkOAgJDgICQ5CgoOQ4CAkOAgJDkJXDofDyWTh9HaQqemtJFtNDphwuZi9T3ysPsPlMOzIDgchwUFIcBASHIQEByHBQUhwEBIchAQHofOcaTL6Jf1wOIwmUqa/9E8nUlZz5srjmSC5GDschAQHIcFBSHAQEhyEBAchwUFIcBASHISexO05S3+Z3+oslan1kxefLn2ayZB9scNBSHAQEhyEBAchwUFIcBASHIQEByHBQWjXv8o/IUsnV7iwS/UdtMNBSHAQEhyEBAchwUFIcBASHIQEByHBQejftYC0W7HLDfEAAAAASUVORK5CYII='/%3e%3c/defs%3e%3c/svg%3e" alt="">
   <aside>
     <p>
       Projet étudiant réalisé par Gaël Gutierrez.
@@ -74,6 +164,4 @@
 
 
   </body>
-</html>
-
 </html>
